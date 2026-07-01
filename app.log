@@ -1,0 +1,11 @@
+2026-07-01 21:43:48,221 - INFO - Home endpoint accessed
+2026-07-01 21:44:38,698 - INFO - User 'Rani' registered successfully.
+2026-07-01 21:47:06,761 - INFO - User 'Rani' logged in successfully.
+2026-07-01 21:48:24,730 - INFO - User 'Rani' logged in successfully.
+2026-07-01 21:48:58,686 - INFO - Task 'Study JLPT N5 KANJI' created by user 'Rani'. Priority: Normal
+2026-07-01 21:49:38,274 - INFO - Task 'Practice Japanese Listening tests' created by user 'Rani'. Priority: Normal
+2026-07-01 21:49:54,169 - INFO - 2 task(s) retrieved for user 'Rani'.
+2026-07-01 21:50:11,616 - INFO - 2 task(s) retrieved for user 'Rani'.
+2026-07-01 21:50:22,065 - INFO - Task 'Study JLPT N5 KANJI' (ID: 7) deleted by user 'Rani'.
+2026-07-01 21:50:30,227 - INFO - 1 task(s) retrieved for user 'Rani'.
+2026-07-01 22:34:34,541 - INFO - Home endpoint accessed
